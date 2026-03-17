@@ -1,0 +1,14 @@
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\bin\Debug\net10.0\UniversityEnrollment.exe
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\bin\Debug\net10.0\UniversityEnrollment.deps.json
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\bin\Debug\net10.0\UniversityEnrollment.runtimeconfig.json
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\bin\Debug\net10.0\UniversityEnrollment.dll
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\bin\Debug\net10.0\UniversityEnrollment.pdb
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\UniversityEnrollment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\UniversityEnrollment.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\UniversityEnrollment.AssemblyInfo.cs
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\UniversityEnrollment.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\UniversityEnrollment.dll
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\refint\UniversityEnrollment.dll
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\UniversityEnrollment.pdb
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\UniversityEnrollment.genruntimeconfig.cache
+C:\Users\dell\source\repos\UniversityEnrollment\UniversityEnrollment\obj\Debug\net10.0\ref\UniversityEnrollment.dll
